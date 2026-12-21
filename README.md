@@ -50,7 +50,8 @@ scRNAseq-system-immunology-demo-2026104995/
 │   └── figure1/
 │
 └── docs/
-    └── analysis_notes.md
+    ├── analysis_notes.md
+    └── github_workflow.md
 ```
 
 The empty `data/`, `results/` and `figures/` subdirectories are part of the local project layout. Git does not track empty directories, so they may not appear on GitHub until they contain files. Raw sequencing data, generated objects, figures and small result tables are deliberately excluded from version control.
@@ -101,6 +102,7 @@ These outputs are generated locally and are not committed to GitHub.
 - `main` is the stable branch and follows the reference parameters from the course tutorial.
 - `revision_1` is a demonstration revision branch. It tests a stricter mitochondrial filtering threshold (`percent.mt < 10`) without changing the stable `main` branch.
 - Commit messages describe one logical change at a time, and the analysis parameters are recorded in [`docs/analysis_notes.md`](docs/analysis_notes.md).
+- The branch, pull request and commit conventions used in this project are documented in [`docs/github_workflow.md`](docs/github_workflow.md).
 
 ## Notes
 

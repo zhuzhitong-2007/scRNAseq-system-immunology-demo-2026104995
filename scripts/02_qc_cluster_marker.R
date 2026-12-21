@@ -41,12 +41,13 @@ dev.off()
 
 # 3. Filter low-quality cells
 # These thresholds should be adjusted according to tissue type and data quality.
+# revision_1: test a stricter mitochondrial threshold (15 -> 10) for sensitivity analysis.
 seu <- subset(
   seu,
   subset =
     nFeature_RNA > 200 &
     nFeature_RNA < 6000 &
-    percent.mt < 15
+    percent.mt < 10
 )
 
 # 4. Normalize data

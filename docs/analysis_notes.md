@@ -44,6 +44,8 @@ nFeature_RNA < 6000
 percent.mt < 15
 ```
 
+The stable `main` branch uses `percent.mt < 15`. The separate `revision_1` experiment applies `percent.mt < 10` as a stricter sensitivity analysis; this change is intentionally not merged into `main`.
+
 ## Dimensional reduction and clustering parameters
 
 ```text
